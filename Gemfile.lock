@@ -103,7 +103,7 @@ GEM
     connection_pool (3.0.3)
     crass (1.0.8)
     date (3.6.0)
-    debug (1.13.2)
+    debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
     dotenv (3.2.0)
@@ -396,7 +396,7 @@ DEPENDENCIES
   brakeman (= 8.1.1)
   bundler-audit (= 0.9.3)
   capybara (= 3.40.0)
-  debug (= 1.13.2)
+  debug (= 1.13.3)
   importmap-rails (= 2.2.3)
   jbuilder (= 2.15.1)
   kamal (= 2.13.0)
@@ -443,7 +443,7 @@ CHECKSUMS
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   crass (1.0.8) sha256=7a0145c7a2c59f8e7923b3a69ce819c444823a00a5127d805298fea13be24efe
   date (3.6.0) sha256=18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580
-  debug (1.13.2) sha256=6f55c806b0aec498cd021c177906c0f59ce974a3654715d27139a0572eea166b
+  debug (1.13.3) sha256=21dacdbe35bcfca030f47f3c6c1888f20524e5afbf4195911f295e6e4eb218dd
   dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
   ed25519 (1.4.0) sha256=16e97f5198689a154247169f3453ef4cfd3f7a47481fde0ae33206cdfdcac506
